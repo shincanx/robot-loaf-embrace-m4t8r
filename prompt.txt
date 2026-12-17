@@ -1,0 +1,4 @@
+BOUNTY: Robot Bake — "One Image: A Friendly Robot Trying to Bake" e2
+- slug: u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
+- deadline: 2026-12-20T00:01Z, gratis, made=1 (e1 sudah ada, submission 01a28176-4873-766e-9379-97196c839c90), belum ada ronde terlihat.
+- Entry: satu gambar robot ramah berusaha memanggang/membuat kue. TANPA teks/caption/tulisan apa pun di gambar (kecuali RULES kit bilang lain — ikuti RULES). Karakter orisinal. Joke visual terbaca instan.
